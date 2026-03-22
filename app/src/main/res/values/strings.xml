@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lab3</string>
+    <string name="inscription">Inscription</string>
+    <string name="nom_prenom">Nom &amp; Prénom</string>
+    <string name="email">Email</string>
+    <string name="phone">Téléphone</string>
+    <string name="adresse">Adresse</string>
+    <string name="ville">Ville</string>
+    <string name="envoyer">Envoyer</string>
+    <string name="recapitulatif">Récapitulatif</string>
+    <string name="retour">Retour</string>
+    <string name="hint_nom">Ex : Chaimaa ELGADAOUI</string>
+    <string name="hint_email">Ex : chaimaa@gmail.com</string>
+    <string name="hint_phone">Ex : +21263578826</string>
+    <string name="hint_adresse">Ex : 290, NAKHIL &#8230;</string>
+    <string name="hint_ville">Ex : Marrakech</string>
+    <string name="msg_error">Nom et Email sont obligatoires.</string>
+</resources>
